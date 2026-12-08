@@ -2,7 +2,7 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
+    "name": "My First Shader!",
     "description": "",
     "tags": []
   },
@@ -15,7 +15,7 @@
           "channel": 0
         }
       ],
-      "code": "void mainImage(out vec4 fragColor, in vec2 fragCoord) {\n    fragColor = vec4(0.0, 0.0, 128.0, 1.0);\n}\n",
+      "code": "void mainImage(out vec4 fragColor, in vec2 fragCoord) {\n    \n    fragColor = vec4(0.0, 0.0, 0.252, 1.0);\n}\n",
       "name": "Image",
       "description": "",
       "type": "image"
