@@ -3,7 +3,7 @@
   "info": {
     "id": "",
     "name": "My First Shader!",
-    "description": "",
+    "description": "This shader shows a midnight indigo background and a mix of the colours of the background, paint, and circle.",
     "tags": []
   },
   "renderpass": [
