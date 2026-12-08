@@ -15,7 +15,7 @@
           "channel": 0
         }
       ],
-      "code": "void mainImage(out vec4 fragColor, in vec2 fragCoord) {\n    vec3 paint = vec3(1.0, 0.647, 0.0);\n    \n    fragColor = vec4(0.0, 0.0, 0.252, 1.0);\n}\n",
+      "code": "void mainImage(out vec4 fragColor, in vec2 fragCoord) {\n    vec2 uv = fragCoord / iResolution.xy;\n    vec3 paint = vec3(uv.x, uv.y, 1.0);\n\n    fragColor = vec4(0.0, 0.0, 0.252, 1.0);\n}\n",
       "name": "Image",
       "description": "",
       "type": "image"
